@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoftwareNews</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../CSS/style1.css">
+</head>
+<body>
+<div class="top-bar py-2 border-bottom border-secondary">
+    <div class="container d-flex justify-content-between align-items-center">
+        <div class="social-icons">
+            <i class="bi bi-facebook me-3"></i>
+            <i class="bi bi-twitter-x me-3"></i>
+            <i class="bi bi-instagram me-3"></i>
+            <i class="bi bi-tiktok me-3"></i>
+            <i class="bi bi-youtube"></i>
+        </div>
+        <div class="d-flex align-items-center">
+            <button id="themeToggle" class="btn btn-outline-light btn-sm me-3">
+                <i id="themeIcon" class="bi bi-sun-fill"></i> MODO
+            </button>
+            <a href="contactos.html" class="btn btn-success btn-sm fw-bold px-3 text-uppercase text-decoration-none">Contactos</a>
+        </div>
+    </div>
+</div>
+<header class="py-4 text-center">
+    <h1 class="display-4 fw-bold logo-text">Tota<span class="text-success">keke</span>.news</h1>
+</header>
+<nav class="navbar navbar-expand-lg border-top border-bottom border-secondary sticky-top bg-body">
+    <div class="container">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+            <ul class="navbar-nav gap-4 fw-bold">
+                <li class="nav-item"><a class="nav-link text-uppercase" href="index.html">Portada</a></li>
+                <li class="nav-item"><a class="nav-link text-uppercase" href="noticias.html">Noticias</a></li>
+                <li class="nav-item"><a class="nav-link text-uppercase" href="sistemas.html">Sistemas</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+    <div class="bg-success text-white py-1 marquee-box">
+        <marquee behavior="scroll" direction="left" scrollamount="7">
+            <b>APPS:</b> Adobe integra IA generativa en toda su suite creativa. | Google Chrome anuncia mejoras en el consumo de memoria RAM. | WhatsApp lanza versión nativa para tablets.
+        </marquee>
+    </div>
+    <main class="container my-5">
+        <div class="row mb-5">
+            <div class="col-12">
+                <h2 class="display-5 fw-bold border-start border-success border-5 ps-3 text-uppercase">Software de Aplicación</h2>
+                <p class="text-muted">Herramientas diseñadas para facilitar tareas específicas al usuario final.</p>
+            </div>
+        </div>
+        <div class="row g-4 mb-4">
+            <div class="col-md-4">
+                <div class="card h-100 bg-transparent border-secondary shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=250&fit=crop" class="card-img-top" alt="Ofimática">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2">Productividad</span>
+                        <h5 class="card-title fw-bold">El futuro de la Ofimática</h5>
+                        <p class="card-text text-secondary">Las suites de oficina ahora predicen tus textos y organizan tu agenda mediante IA integrada.</p>
+                        <button class="btn btn-outline-success btn-sm w-100 fw-bold" onclick="mostrarAlertaNoticia('Futuro Ofimática')">LEER MÁS</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 bg-transparent border-secondary shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=250&fit=crop" class="card-img-top" alt="Gaming">
+                    <div class="card-body">
+                        <span class="badge bg-primary mb-2">Entretenimiento</span>
+                        <h5 class="card-title fw-bold">Motores Gráficos 2026</h5>
+                        <p class="card-text text-secondary">El software de entretenimiento alcanza niveles de fotorrealismo nunca antes vistos en tiempo real.</p>
+                        <button class="btn btn-outline-success btn-sm w-100 fw-bold" onclick="mostrarAlertaNoticia('Motores Gráficos')">LEER MÁS</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 bg-transparent border-secondary shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400&h=250&fit=crop" class="card-img-top" alt="Navegadores">
+                    <div class="card-body">
+                        <span class="badge bg-danger mb-2">Web</span>
+                        <h5 class="card-title fw-bold">Navegadores y Privacidad</h5>
+                        <p class="card-text text-secondary">Nuevas aplicaciones web enfocadas 100% en la protección de datos y el bloqueo de rastreadores.</p>
+                        <button class="btn btn-outline-success btn-sm w-100 fw-bold" onclick="mostrarAlertaNoticia('Navegadores Privacidad')">LEER MÁS</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 bg-transparent border-secondary shadow-sm">
+                    <img src="../IMG/UI.jpg" class="card-img-top" alt="Diseño">
+                    <div class="card-body">
+                        <span class="badge bg-warning text-dark mb-2">Diseño</span>
+                        <h5 class="card-title fw-bold">Revolución en Diseño UI/UX</h5>
+                        <p class="card-text text-secondary">Herramientas de prototipado colaborativo permiten a equipos globales diseñar interfaces en tiempo real.</p>
+                        <button class="btn btn-outline-success btn-sm w-100 fw-bold" onclick="mostrarAlertaNoticia('Diseño UI/UX')">LEER MÁS</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 bg-transparent border-secondary shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400&h=250&fit=crop" class="card-img-top" alt="Seguridad">
+                    <div class="card-body">
+                        <span class="badge bg-dark mb-2 border border-secondary">Seguridad</span>
+                        <h5 class="card-title fw-bold">Antivirus Pro</h5>
+                        <p class="card-text text-secondary">Software de protección que utiliza aprendizaje profundo para detectar amenazas antes de que se ejecuten.</p>
+                        <button class="btn btn-outline-success btn-sm w-100 fw-bold" onclick="mostrarAlertaNoticia('Ciberseguridad')">LEER MÁS</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 bg-transparent border-secondary shadow-sm">
+                    <img src="../IMG/GEstion.jpg" class="card-img-top" alt="Gestión">
+                    <div class="card-body">
+                        <span class="badge bg-info mb-2">Empresarial</span>
+                        <h5 class="card-title fw-bold">Gestión de Equipos</h5>
+                        <p class="card-text text-secondary">Las aplicaciones de organización de tareas se vuelven esenciales para el flujo de trabajo híbrido.</p>
+                        <button class="btn btn-outline-success btn-sm w-100 fw-bold" onclick="mostrarAlertaNoticia('Gestión Proyectos')">LEER MÁS</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-dark text-white pt-5 mt-5 border-top border-success border-4">
+        <div class="container text-center pb-4">
+            <h2 class="fw-bold logo-text mb-3">software<span class="text-success">NEWS</span></h2>
+                <p class="small text-secondary mb-0">copy; 2026 totakakenews.</p>
+        </div>
+    </footer>
+    <script src="../JAVA/java.js"></script>
+</body>
+</html>
